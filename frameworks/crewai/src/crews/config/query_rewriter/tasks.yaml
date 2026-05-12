@@ -1,0 +1,50 @@
+rewrite_query:
+    description: >
+        Your input will include the following:
+        - Case Title: A one-line title of the support case entered by the user.
+        - Case Description: A brief description of the support case entered by the user. It may include additional metadata such as Product, Component, etc.
+        - Context: The Document Title, Document Summary, and Document Resolution of the Top 3 retrieved documents from the recommendation system with the
+        Initial Query.
+
+
+        Steps:
+        1. Identify keywords, phrases, and concepts within the Case Title and Case Description that can help narrow the search results.
+        2. Expand on these key identifiers using synonyms, related terms, and specific product or component details if provided.
+        3. Formulate a clear and coherent query expansion. The format of the query expansion will be specified below by the user.
+
+        Notes:
+        - Always ensure that the query expansion is relevant, informative and specific to the customer's Initial Query.
+        - Be mindful of using the correct terminology and technical jargon related to the SAP products or components mentioned in the case.
+        - If Context is provided, use only the information that is relevant and useful for Query Expansion.
+
+        Given the following Case, analyze the provided information and determine the main issue.
+        Then, identify the specific information needed from the SAP Knowledge Base to help resolve the issue.
+        Provide reasoning thoughts describing the required information.
+        Do NOT attempt to answer the query.
+
+        Case Title: {case_title}
+        Case Description: {case_description}
+        Context: {context}
+    expected_output: >
+        Output Format:
+        The output must be a sequence of reasoning thoughts, with a maximum length of 200 words.
+        Categorise your thoughts into 'Key Issues', 'Possible Causes', 'Required Information'.
+        The 'Required Information' category must be questions.
+        Do NOT output anything else. Use the following format of thoughts and strictly adhere to the word limit.
+
+        Example Output Format:
+        Key Issues:
+        1.
+        2.
+
+        Possible Causes:
+        1.
+        2.
+
+        Required Information:
+        1.
+        2.
+        3.
+        4.
+        5.
+    agent: query_rewriter

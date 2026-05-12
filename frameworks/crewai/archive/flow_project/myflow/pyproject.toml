@@ -1,0 +1,21 @@
+[project]
+name = "myflow"
+version = "0.1.0"
+description = "myflow using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "authlib>=1.5.2",
+    "crewai[tools]>=0.102.0,<1.0.0",
+]
+
+[project.scripts]
+kickoff = "myflow.main:kickoff"
+plot = "myflow.main:plot"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "flow"

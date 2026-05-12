@@ -1,0 +1,230 @@
+note to sap support: i consent to sap support reproducing the described issue while connected remotely to my non-production environments, using any steps provided by me in the description below. if it is necessary to do this in a production environment, sap support will contact me specifically before proceeding.
+note to sap support: i give my approval for sap support to reproduce the described issue, while connected to my impacted non-production environments, using any steps provided in the description below or provided later, even if the steps result in a change being made, until the issue is closed.
+note to sap support: i give my approval for sap support to reproduce the issue described, while connected to my impacted non-production environments, using any steps provided in the description below or provided later, even if the steps result in a change being made, until the issue is closed.
+join the s/4hana cloud user community for first level support. find answers and ask questions on the product forums moderated by sap experts, partners and your peers. the community is a private channel focused on end user content, best practices and q&a. login now to post your question!
+i would like to inform you that your incident has been received and our colleagues are going to analyze your query. they will contact you as soon as possible.
+i would like to inform your incident has been routed to development support. our development team  will contact you as soon as possible.
+image/data in this kba is from sap internal systems, sample data, or demo systems. any resemblance to real data is purely coincidental.
+i would like to inform you that developers are still working on the issue reported by you. they will contact you as soon as possible.
+as screenshot below image/data in this kba is from sap internal systems, sample data, or demo systems.
+schedule an expert https://support.sap.com/en/my-support/incidents.html#section_1575600800
+i consent to sap support reproducing the described issue while connected remotely to
+expert chat https://support.sap.com/en/my-support/incidents.html#section_1554503147
+please consider this request on top priority and help us to resolve the issue asap
+even if the steps result in a change being made, until the issue is closed
+you can find in the attached word document more detail with print screens
+get answers quickly and conveniently! try our brand new support services:
+please see the screen shots for details and steps to reproduce the issue
+what are the consequences for the business if the go live is delayed?
+kindly resolve the issue at the earliest as it is affecting business
+using any steps provided in the description below or provided later
+i give my approval for sap support to reproduce the described issue
+i give my approval for sap support to reproduce the issue described
+using any steps provided in the description below or provided later
+see the screen shots for details and steps to reproduce the issue
+please check attached error screenshot as well for your reference
+please see below for the issue currently we are facing in details
+please check attached error screenshot for your reference as well
+guided answers https://launchpad.support.sap.com/#/notes/2492603
+please check the attachments and inform us as soon as possible
+incident created with dsx built-in support (sap note 2779152)
+(at what time or until what time who will do what and how):
+while connected to my impacted non-production environments
+via: skye chat / skype phone / email (select one of them),
+if it is necessary to do this in a production environment
+please feel free to call if you have any additional query
+i consent to sap support reproducing the described issue
+please refer to the attached file for additional details
+using any steps provided by me in the description below
+kindly let us know if you need any further information
+please refer the screen shot below for your reference
+any resemblance to real data is purely coincidental.
+automatically uploaded file from application context
+please assist on the issue and provide us resolution
+please find the attached document for your reference
+sap contact (name, id, phone number if applicable):
+kindly let us know if you need any more information
+any resemblance to real data is purely coincidental
+analysis conducted, action taken and progress (a):
+please refer to the attachment for further details
+i am sharing the received error in the attachment
+can you please check and resolve this issue asap
+can you please have a look and help us with that
+can you please have a look and help us with this
+even if the steps result in a change being made
+kindly let us know if you need any further info
+i have attached screen shot for your reference
+technical problem and the current status (p):
+details screenshot can be found in attachment
+we have attached screenshots for your review
+sap support contact details: see note 560499
+request you to please treat this as priority
+kindly let us know if you need any more info
+attached more information about this problem
+your urgent support required for below issue
+next processor / queue manager’s full name:
+thank you in advance for your time and help
+please find analysis in attached document
+i have attached a snapshot for reference
+product area selected: sap s/4hana cloud
+let me know if you need more information
+request you to please check and suggest
+your support will be highly appreciated
+component selected (manual selection):
+customer contact (name, phone number):
+can you please have a look and help us
+attaching the screenshot for reference
+please see the error details attached
+is this a showstopper for going live?
+please refer the screen shot attached
+your support required for below issue
+please find some screenshots attached
+please let us know how can we proceed
+the affected system environment (e):
+please refer the screenshot attached
+please see the attached screen shot
+until when the issue must be solved
+while connected to my impacted non
+can you please suggest next action
+thank you in advance for your help
+thanks in advance for your support
+support will be highly appreciated
+pls let us know how can we proceed
+https://s4hanacloud.community.sap
+please call for any clarification
+enclosed document has the details
+looking forward for your comments
+could you please help and suggest
+consultants involved in project?
+please see the attached document
+thanks in advance for your help
+product / product area selected
+please take a look at this asap
+attached document for reference
+document attached for reference
+my non-production environments
+refer the screen shot attached
+can you please help us on this
+with how many users affected,
+please refer to my attachment
+kindly check and confirm asap
+many thanks and best regards
+(product function selection)
+sap support will contact me
+could you please suggest us
+can you please help support
+kindly verify from your end
+--- steps to reproduce ---
+product function selection
+can you please have a look
+thank you for your support
+thank you and best regards
+can you please investigate
+--- support assistant ---
+product function selected
+until the issue is closed
+please advice on priority
+below are the job details
+created from bold360 chat
+can you please support us
+if you need anything else
+see attached for details
+waiting to hear from you
+--research (internal)--
+expected next steps (n)
+production environments
+please see doc attached
+please see attached doc
+see screenshot attached
+please check and advice
+thanks a lot in advance
+--steps to reproduce--
+additional information
+can you please help me
+can you please confirm
+product area selected:
+customer contact (c):
+product area selected
+can you please advise
+application component
+please do the needful
+please find the below
+i attached screenshot
+see details attached
+number of end users?
+++issue definition++
+--customer contact--
+business impact (b):
+thank you in advance
+created from bold360
+note to sap support
+--- description ---
+--business impact--
+++troubleshooting++
+handover done with:
+note to sap support
+we await your reply
+can you please help
+please can you help
+can you please help
+screenshot attached
+please let me know
+--- production ---
+--data collected--
+questions answered
+please let us know
+component selected
+thanks and regards
+dear sir or madam
+support assistant
+thank you and br
+dear sap experts
+manual selection
+hello collegaues
+--environment--
+--next action--
+additional info
+pfa screenshot
+hello sap team
+good afternoon
+business user
+please advise
+dear customer
+none of these
+--research--
+--solution--
+##handover##
+can you help
+thanks a lot
+best regards
+kind regards
+warm regards
+good morning
+dear support
+expert area:
+--symptom--
+++solving++
+many thanks
+hi sap team
+kindly help
+pfa screen
+hello team
+see images
+--cause--
+thank you
+hi expert
+hello sap
+hi there
+dear sap
+hi team
+hi dear
+regards
+hi sap
+regard
+thanks
+[cim]
+hello
+dear
+hi,
+hi!
+...

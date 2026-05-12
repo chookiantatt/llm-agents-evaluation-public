@@ -1,0 +1,39 @@
+grade_context:
+    description: >
+        Your input will include the following:
+        - Case Title: A one-line title of the support case entered by the user.
+        - Case Description: A brief description of the support case entered by the user. It may include additional metadata such as Product, Component or others.
+        - Document Title: A one-line title of the knowledge base document.
+        - Document Summary: A brief summary of the contents of the knowledge base document.
+        - Document Resolution: A brief text on the relevant instructions to resolve the customer's query.
+
+        Steps:
+        1. Read the Case Title and Case Description to understand the customer's query.
+        2. Compare the Document Title, Document Summary, and Document Resolution with the customer's query.
+        3. Determine if the document contains keyword(s) or semantic meaning related to the user's question.
+        4. If the document is relevant, grade it as yes. If not, grade it as no.
+
+        Notes:
+        - The system may provide additional informaiton or metadata in the Case Title or Case Description, but the focus should be on the customer's query.
+        - If the Document Resolution does not contain relevant information, but the Document Summary or Document Title does, the document can still be relevant.
+        - If the Document is ambiguous or unclear, it may be difficult to determine its relevance. In such cases, err on the side of caution and mark it as irrelevant.
+
+        Given the following Case and Document, analyze the provided information in the Document and grade whether it is relevant to the customer Case.
+        If it is relevant, output '<yes>'. If it is not relevant, output '<no>'.
+
+        Case Title: {case_title}
+        Case Description: {case_description}
+
+        Document Title: {doc_title}
+        Document Summary: {doc_summary}
+        Document Resolution: {doc_resolution}
+    expected_output: >
+        Output Format:
+        Your output MUST ONLY be a single token <yes> or <no>. Do NOT provide any explanations or reasoning.
+
+        Example Output 1:
+        <yes>
+
+        Example Output 2:
+        <no>
+    agent: context_grader

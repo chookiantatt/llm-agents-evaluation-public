@@ -1,0 +1,28 @@
+generate_answer:
+    description: >
+        Your input will include the following:
+        - Case Title: A one-line title of the support case entered by the user.
+        - Case Description: A brief description of the support case entered by the user. It may include additional metadata such as Product, Component or others.
+        - Context: The retrieved documents concatenated together.
+
+        Each Document in the Context will have the following field:
+        - Document Title: A one-line title of the knowledge base document.
+        - Document Summary: A brief summary of the contents of the knowledge base document.
+        - Document Resolution: A brief text on the relevant instructions to resolve the customer's query.
+
+        Steps:
+        1. Read the Case Title and Case Description to understand the customer's query.
+        2. Compare the Context with the customer's query.
+        3. Answer the given query using relevant information from the Context.
+
+        Notes:
+        - If you do not know the answer, do not attempt to answer and advise them to refer to the recommended documents.
+
+        Case Title: {case_title}
+        Case Description: {case_description}
+        Context: {context}
+    expected_output: >
+        Output Format:
+        The generated answer to resolve customer query, with a maximum length of 200 words.
+        Do NOT output anything else, only provide your final answer and adhere to the word limit.
+    agent: answer_generator
